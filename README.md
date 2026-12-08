@@ -1,11 +1,20 @@
 # HappyWan API & Online Studio Guide — TypeScript & Python SDK (Wan 4.0)
 
+[![API Powered by apimodels.app](https://img.shields.io/badge/API%20Powered%20by-apimodels.app-FFE064?style=for-the-badge&labelColor=0A0A0C)](https://apimodels.app/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)
+[![Try Online Studio](https://img.shields.io/badge/Browser%20Studio-happywan4.video-AE5DFF?style=for-the-badge&labelColor=0A0A0C)](https://happywan4.video/?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)
+[![HappyWan API Docs](https://img.shields.io/badge/API%20Docs-apimodels.app%2Fdocs-222228?style=for-the-badge)](https://apimodels.app/docs/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)
+
 **English** | [简体中文](./README.zh-CN.md)
+
+> [!TIP]
+> **Need a HappyWan (Wan 4.0 GA) REST API key right now — with zero Alibaba Cloud KYB?**
+> This SDK is powered by **[apimodels.app](https://apimodels.app/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)** — one unified API key & balance for **HappyWan (`$0.05/s` 480P · `$0.10/s` 720P · `$0.20/s` 1080P Standard · `$0` on failed jobs)**, **Kling 4.0**, **Seedance 2.5**, **Veo 3.1**, **Grok Imagine Video 1.5**, and **Hosted MCP**.
+> 👉 **[Get your HappyWan API Key & Playground on apimodels.app ↗](https://apimodels.app/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)** · **[Read Full API Docs ↗](https://apimodels.app/docs/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)** · **[Browse 184 Verified Clips & Prompts ↗](https://apimodels.app/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)**
 
 Zero-dependency **TypeScript / Node.js 18+** and **Python 3.9+** SDK, CLI, and pre-flight schema validator for **HappyWan** (`happywan` Standard & `happywan-prime` high-speed Prime, Alibaba's Wan 4.0 GA multimodal AI video generation model): **2 to 45 second** continuous single-pass MP4/MOV video synthesis (prompts up to **25,000 characters**) with **native synchronized audio**, **First-Frame**, **First + Last Frame**, **Last-Frame-Only**, **up to 70 multimodal reference assets** (50 images + 10 video clips + 10 audio tracks), watermark-free `lastFrameUrl`, and **1080p video edit & extend**.
 
-- **Try HappyWan Online (No Code Browser Studio):** [**https://happywan4.video**](https://happywan4.video) — 4 interactive modes (`Text`, `Image`, `First+Last`, `Last Frame`), 2–45s duration, 7 aspect ratios including `21:9`, 75 one-time welcome credits for eligible new Google accounts (1× 5s 720p or 9s 480p clip), and 0 charge on failed renders.
-- **50-Image Omni-Reference Web Playground & Instant REST API Keys (No Enterprise Cloud KYB):** [**https://apimodels.app/models/happywan**](https://apimodels.app/models/happywan) ([Official Usage & Prompt Guide](https://apimodels.app/happywan-guide) · [API Docs](https://apimodels.app/docs/happywan) · [184 Verified Clips & Prompts](https://apimodels.app/happywan-prompts)) — Permanently live in General Availability (no preview cutoff date), billed strictly per succeeded second: Standard (`model: "happywan"`) at **`$0.05/s` 480P · `$0.10/s` 720P · `$0.20/s` 1080P**, or Prime high-speed pool (`model: "happywan-prime"`) at **`$0.0816/s` · `$0.168/s` · `$0.336/s`** output (`$0.049 / $0.1008 / $0.2016/s` on input reference video).
+- **50-Image Omni-Reference Web Playground & Instant REST API Keys (No Enterprise Cloud KYB):** [**apimodels.app/models/happywan**](https://apimodels.app/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api) ([Official Usage & Prompt Guide](https://apimodels.app/happywan-guide?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api) · [API Docs](https://apimodels.app/docs/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api) · [184 Verified Clips & Prompts](https://apimodels.app/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)) — Permanently live in General Availability (no preview cutoff date), billed strictly per succeeded second: Standard (`model: "happywan"`) at **`$0.05/s` 480P · `$0.10/s` 720P · `$0.20/s` 1080P**, or Prime high-speed pool (`model: "happywan-prime"`) at **`$0.0816/s` · `$0.168/s` · `$0.336/s`** output (`$0.049 / $0.1008 / $0.2016/s` on input reference video).
+- **Try HappyWan Online (No-Code Browser Studio):** [**https://happywan4.video**](https://happywan4.video) — 4 interactive modes (`Text`, `Image`, `First+Last`, `Last Frame`), 2–45s duration, 7 aspect ratios including `21:9`, 75 one-time welcome credits for eligible new Google accounts (1× 5s 720p or 9s 480p clip), and 0 charge on failed renders.
 
 ---
 
@@ -134,18 +143,27 @@ Migrating from **Wan 3.0** ([full Wan 3.0 → HappyWan diff](https://happywan4.v
 
 ---
 
+## Why Call HappyWan Through `apimodels.app`?
+
+| Benefit | What You Get on [`apimodels.app`](https://apimodels.app/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api) |
+| :--- | :--- |
+| **One Key, 19+ Flagship Video Models** | Switch seamlessly between `happywan`, `happywan-prime`, `kling-4.0`, `seedance-2.5`, `veo-3.1`, and `grok-imagine-video-1.5` on one balance. |
+| **Zero Enterprise Cloud KYB** | Create a production API key in seconds without Singapore/China cloud account verification or allowlist waits. |
+| **Atomic `$0` Failed-Job Billing** | Failed or moderation-rejected generations are never billed; omitted resolution safely defaults to `720P` instead of `1080P`. |
+| **Full 7-Mode Spec + ComfyUI & MCP** | Supports 70-asset `reference`, 1080P `edit` & `extend`, `mov`, clean `lastFrameUrl`, [ComfyUI custom nodes](https://github.com/apimodels/ComfyUI-HappyWan), and Hosted MCP. |
+
 ## Resources & Guides
 
-- **Online Video Generator Studio:** [https://happywan4.video](https://happywan4.video)
-- **First-Frame, First+Last & Last-Frame-Only Studio:** [https://happywan4.video/happywan-image-to-video](https://happywan4.video/happywan-image-to-video)
+- **Developer Playground, REST API Keys & Docs:** [apimodels.app/models/happywan](https://apimodels.app/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api) · [API Docs](https://apimodels.app/docs/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api) · [AI Video Pricing Leaderboard](https://apimodels.app/compare/ai-video-api-pricing?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)
+- **Official HappyWan Usage & Prompting Guide (EN/ZH/ES/PT):** [apimodels.app/happywan-guide](https://apimodels.app/happywan-guide?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)
+- **184 Verified Community Clips & Prompts:** [apimodels.app/happywan-prompts](https://apimodels.app/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api) · [Engineering Review](https://apimodels.app/happywan-review?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api)
+- **Online Video Generator Studio:** [https://happywan4.video](https://happywan4.video) · [Wan 4.0 Studio](https://happywan4.video/wan-4-video-generator)
+- **First + Last Frame & Last-Frame-Only Studio:** [https://happywan4.video/first-last-frame-ai-video](https://happywan4.video/first-last-frame-ai-video) · [Image to Video](https://happywan4.video/happywan-image-to-video)
+- **45-Second Single-Take AI Video Guide:** [https://happywan4.video/45-second-ai-video-generator](https://happywan4.video/45-second-ai-video-generator)
 - **24 Copy-Ready HappyWan Prompts (45s & 21:9):** [https://happywan4.video/happywan-prompts](https://happywan4.video/happywan-prompts)
-- **Wan 3.0 → HappyWan (Wan 4) Migration Guide:** [https://happywan4.video/happywan-vs-wan-3](https://happywan4.video/happywan-vs-wan-3)
-- **HappyWan vs. Seedance 2.5 Comparison:** [https://happywan4.video/happywan-vs-seedance-2-5](https://happywan4.video/happywan-vs-seedance-2-5)
+- **Model Comparisons:** [HappyWan vs. Kling 4.0](https://happywan4.video/happywan-vs-kling-4) · [HappyWan vs. Seedance 2.5](https://happywan4.video/happywan-vs-seedance-2-5) · [Wan 3.0 → HappyWan Diff](https://happywan4.video/happywan-vs-wan-3)
 - **Free Credits & Per-Second Cost Calculator:** [https://happywan4.video/happywan-free](https://happywan4.video/happywan-free)
 - **Structured AI & Product Facts (`/ai-info`):** [https://happywan4.video/ai-info](https://happywan4.video/ai-info) · [`llms.txt`](https://happywan4.video/llms.txt)
-- **Official HappyWan Usage & Prompting Guide (EN/ZH/ES/PT):** [https://apimodels.app/happywan-guide](https://apimodels.app/happywan-guide)
-- **184 Verified Community Clips & Prompts:** [https://apimodels.app/happywan-prompts](https://apimodels.app/happywan-prompts) · [Engineering Review](https://apimodels.app/happywan-review)
-- **Developer Playground, REST API Keys & Docs:** [https://apimodels.app/models/happywan](https://apimodels.app/models/happywan) · [https://apimodels.app/docs/happywan](https://apimodels.app/docs/happywan)
 
 ## Disclaimer
 

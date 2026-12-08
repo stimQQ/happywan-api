@@ -1,6 +1,15 @@
 # HappyWan（阿里万相 4.0 / Wan 4）在线体验与 REST API 开源 SDK（TypeScript & Python）
 
+[![API 由 apimodels.app 提供](https://img.shields.io/badge/API%20Powered%20by-apimodels.app-FFE064?style=for-the-badge&labelColor=0A0A0C)](https://apimodels.app/zh/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh)
+[![在线免代码工作台](https://img.shields.io/badge/在线工作台-happywan4.video-AE5DFF?style=for-the-badge&labelColor=0A0A0C)](https://happywan4.video/zh?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh)
+[![API 中文文档](https://img.shields.io/badge/API%20中文文档-apimodels.app-222228?style=for-the-badge)](https://apimodels.app/zh/docs/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh)
+
 [English](./README.md) | **简体中文**
+
+> [!TIP]
+> **免阿里云企业实名，立即获取 HappyWan（Wan 4.0 GA）正式版 REST API Key：**
+> 本 SDK 底层统一接入 **[apimodels.app](https://apimodels.app/zh/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh)** —— 一把 API Key 与同一份余额同时调用 **HappyWan Standard（`$0.05/s` 480P · `$0.10/s` 720P · `$0.20/s` 1080P，失败 `$0`）**、**HappyWan Prime 高速池**、**可灵 Kling 4.0**、**Seedance 2.5**、**Veo 3.1** 与托管 MCP。
+> 👉 **[前往 apimodels.app 获取 API Key 与 50 图参考 Playground ↗](https://apimodels.app/zh/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh)** · **[查看中文接口文档 ↗](https://apimodels.app/zh/docs/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh)** · **[184 条实测视频与提示词库 ↗](https://apimodels.app/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh)**
 
 零外部依赖的 **HappyWan（正式版标准档 `happywan` 与高速档 `happywan-prime`，兼容别名 `happywan-preview`，阿里万相 4.0 / Wan 4.0 多模态视频生成模型）** **Node.js / TypeScript** 与 **Python 3.9+** 异步调用 SDK、命令行工具（CLI）及本地参数校验器。支持最长 **25,000 字符**分镜提示词、单次连续直出 **2–45 秒** 带**原生同步语音/音效**的 480P / 720P / 1080P 视频，涵盖**文生视频**、**首帧图生视频**、**首尾帧过渡**、**仅尾帧（Last-Frame-Only 终点反推）**、**最多 70 个多模态参考素材**（50 图 + 10 视频 + 10 音频）、无水印尾帧 `lastFrameUrl` 以及 **1080P 视频编辑（`edit`）与续写延长（`extend`）**。
 
@@ -98,15 +107,16 @@ print("成片地址:", result["video_url"])
 
 ---
 
-## 四、实用文档与提示词库
+## 四、实用文档、API 入口与提示词库
 
-- **HappyWan 在线生成工作台**：[https://happywan4.video](https://happywan4.video)
-- **首帧 / 首尾帧 / 仅尾帧在线生成指南**：[https://happywan4.video/happywan-image-to-video](https://happywan4.video/happywan-image-to-video)
+- **开发者 REST API 与多模型网关（apimodels.app）**：[获取 HappyWan API Key 与在线 Playground](https://apimodels.app/zh/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh) · [中文 API 文档](https://apimodels.app/zh/docs/happywan?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh) · [19 款视频模型 API 价格与成功率榜单](https://apimodels.app/compare/ai-video-api-pricing?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh) · [ComfyUI 节点仓库](https://github.com/apimodels/ComfyUI-HappyWan)
+- **HappyWan 官方使用与提示词实战指南（45 秒分镜公式 / 70 素材 @ 绑定 / 声音方言符号）**：[apimodels.app/zh/happywan-guide](https://apimodels.app/zh/happywan-guide?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh)
+- **184 条实测视频与逐字提示词库**：[apimodels.app/zh/happywan-prompts](https://apimodels.app/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh) · [深度工程测评](https://apimodels.app/zh/happywan-review?utm_source=github&utm_medium=referral&utm_campaign=stimqq_happywan_api_zh)
+- **HappyWan 在线生成工作台**：[https://happywan4.video/zh](https://happywan4.video/zh)（英文主站：[happywan4.video](https://happywan4.video)）
+- **首尾帧 & 仅尾帧在线控制**：[https://happywan4.video/first-last-frame-ai-video](https://happywan4.video/first-last-frame-ai-video) · [图生视频指南](https://happywan4.video/happywan-image-to-video)
+- **45 秒长镜头单次直出指南**：[https://happywan4.video/45-second-ai-video-generator](https://happywan4.video/45-second-ai-video-generator)
 - **24 条可直接复制的 45 秒长镜头与有声提示词**：[https://happywan4.video/happywan-prompts](https://happywan4.video/happywan-prompts)
-- **HappyWan vs Seedance 2.5 深度对比**：[https://happywan4.video/happywan-vs-seedance-2-5](https://happywan4.video/happywan-vs-seedance-2-5)
-- **HappyWan 官方使用与提示词实战指南（45 秒分镜公式 / 70 素材 @ 绑定 / 声音方言符号）**：[https://apimodels.app/zh/happywan-guide](https://apimodels.app/zh/happywan-guide)
-- **184 条实测视频与逐字提示词库**：[https://apimodels.app/zh/happywan-prompts](https://apimodels.app/zh/happywan-prompts) · [深度工程测评](https://apimodels.app/zh/happywan-review)
-- **在线工作台、REST API 参数手册与价格表**：[https://apimodels.app/zh/models/happywan](https://apimodels.app/zh/models/happywan) · [https://apimodels.app/zh/docs/happywan](https://apimodels.app/zh/docs/happywan) · [https://happywan4.video/happywan-api](https://happywan4.video/happywan-api)
+- **横向深度对比**：[HappyWan vs 可灵 Kling 4.0](https://happywan4.video/happywan-vs-kling-4) · [HappyWan vs Seedance 2.5](https://happywan4.video/happywan-vs-seedance-2-5) · [HappyWan vs Wan 3.0](https://happywan4.video/happywan-vs-wan-3) · [API 指南](https://happywan4.video/happywan-api)
 
 ## 独立性声明
 
